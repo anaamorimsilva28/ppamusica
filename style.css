@@ -1,7 +1,83 @@
+/* ===== ESTILO DO TÍTULO PRINCIPAL ===== */
 h1 {
-    font-size: 50px;
-    color: rgb(255, 0, 0);
+    font-size: 55px;
+    color: #FFD700; /* DOURADO - igual troféu! */
+    text-align: center;
+    font-family: Arial, sans-serif;
+    text-shadow: 0 0 30px rgba(255, 215, 0, 0.4); /* Brilho dourado */
+    letter-spacing: 3px; /* Espaço entre as letras - MAIS ELEGANTE */
+    margin-top: 30px;
 }
+
+/* ===== FUNDO DO SITE ===== */
 body {
-    background-color: black;
+    background-color: #0a0a0a; /* Preto bem escuro (preto premium!) */
+    margin: 0;
+    padding: 20px;
+}
+
+/* ===== TÍTULOS DAS CATEGORIAS ===== */
+h2 {
+    color: #FFD700; /* DOURADO */
+    font-size: 32px;
+    text-align: center;
+    margin-top: 50px;
+    margin-bottom: 30px;
+    font-family: Arial, sans-serif;
+    background-color: rgba(255, 215, 0, 0.1); /* Fundo dourado transparente */
+    padding: 12px;
+    border-radius: 50px; /* Cantos bem arredondados */
+    max-width: 450px;
+    margin-left: auto;
+    margin-right: auto;
+    border: 2px solid #FFD700; /* Borda dourada */
+    letter-spacing: 2px;
+}
+
+/* ===== TODOS OS VÍDEOS ===== */
+iframe {
+    display: block;
+    margin: 25px auto;
+    width: 80%;
+    max-width: 560px;
+    height: 315px;
+    border-radius: 15px;
+    border: 3px solid #FFD700; /* Borda dourada */
+    box-shadow: 0 8px 30px rgba(255, 215, 0, 0.2); /* Sombra dourada suave */
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+/* ===== EFEITO QUANDO PASSAR O MOUSE ===== */
+iframe:hover {
+    transform: scale(1.05); /* Aumenta 5% */
+    border-color: #FFD700;
+    box-shadow: 0 10px 40px rgba(255, 215, 0, 0.5); /* Sombra mais forte */
+}
+
+/* ===== RODAPÉ ===== */
+footer {
+    background: linear-gradient(90deg, #0a0a0a, #1a1a0a, #0a0a0a); /* Fundo com degradê */
+    color: #FFD700; /* Texto dourado */
+    text-align: center;
+    padding: 30px 20px;
+    margin-top: 60px; /* Espaço antes do rodapé */
+    border-top: 3px solid #FFD700; /* Linha dourada separando */
+    border-radius: 20px 20px 0 0; /* Cantos arredondados em cima */
+    font-family: Arial, sans-serif;
+    font-size: 20px;
+    letter-spacing: 2px;
+}
+
+footer p {
+    margin: 8px 0; /* Espaço entre as linhas */
+}
+
+footer p:first-child {
+    font-size: 24px; /* Primeira linha maior */
+    font-weight: bold; /* Negrito */
+}
+
+footer p:last-child {
+    font-size: 18px; /* Segunda linha um pouco menor */
+    opacity: 0.8; /* Mais suave */
 }
